@@ -1,6 +1,6 @@
 # 멀티모달 AI 기반 미래 소아 의료 공백 예측 시스템
 
-**Pediatric Care Gap AI** · 프로젝트 기획 단계
+**Kids Health Map** · 프로젝트 기획 단계
 
 ## 1. 프로젝트 개요
 
